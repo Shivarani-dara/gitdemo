@@ -1,3 +1,4 @@
 initial project
 development started
 login feature added
+release 0.1 fixes
